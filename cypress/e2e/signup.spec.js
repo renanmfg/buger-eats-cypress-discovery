@@ -55,10 +55,10 @@ describe('Signup', () => {
             { field: 'postalcode', output: 'É necessário informar o CEP' },
             { field: 'number', output: 'É necessário informar o número do endereço' },
             { field: 'method_delivery', output: 'Selecione o método de entrega' },
-            { field: 'cnh', output: 'Adicione uma foto da sua CN' }
+            { field: 'cnh', output: 'Adicione uma foto da sua CNH' }
         ]
 
-        before(function () {
+        beforeEach(function () {
             signupPage.go()
             signupPage.submit()
         })
